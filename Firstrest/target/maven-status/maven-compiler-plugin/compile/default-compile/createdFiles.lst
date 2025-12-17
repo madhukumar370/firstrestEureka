@@ -1,0 +1,5 @@
+com/tcs/boot/controller/LoanController.class
+com/tcs/boot/repository/LoanRepository.class
+com/tcs/boot/entity/Loan.class
+com/tcs/boot/service/LoanService.class
+com/tcs/boot/FirstRestApplication.class

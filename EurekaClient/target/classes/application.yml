@@ -1,0 +1,16 @@
+server:
+  port: 8191
+
+#spring:
+#  application:
+#    name: EurekaClient-app
+#
+##this gateway app
+#
+#  cloud:
+#    gateway:
+#      routes:
+#       -id: First-rest-route
+#       uri: http://localhost:9999
+#       predicates:
+#       - Path=/loan/api/v1.0/**
